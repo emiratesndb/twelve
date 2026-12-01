@@ -1,0 +1,7 @@
+# robots.txt for Ecosystem 123
+# https://emiratesndb.github.io/exits/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://emiratesndb.github.io/exits/sitemap.xml
